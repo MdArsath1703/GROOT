@@ -40,8 +40,6 @@ It runs on the Gemini Live API for native audio streaming, and it can also run f
 
 All you need is **Python 3.13 or newer** installed from [python.org](https://www.python.org/downloads/) (tick **"Add python.exe to PATH"** during installation).
 
-Go to [Releases]
-
 1. Download or clone this repository, keeping `GROOT.exe` in the same folder as `main.py`.
 2. Double-click **`GROOT.exe`**.
 3. **First launch:** `GROOT.exe` automatically finds Python, creates a private `.venv` folder, runs `setup.py` in a console window to install the required dependencies, and then opens GROOT. The first setup needs an internet connection and can take a few minutes.
